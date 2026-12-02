@@ -2,12 +2,17 @@
 objekt: karte
 bereich: meg-rope
 erstellt: 2026-11-08
-stand: 2026-11-08
-status: abnahme
+stand: 2026-12-02
+status: erledigt
+abnahme: 0
 ---
 # B1 – Etappe 1: Schwingen
 
+**Abnahme:** Art 0 – durch Gebrauch (Triage 02.12.2026).
+
 **Go:** BAU FREI von Pascal am 08.11.2026. Konzept: `docs/konzept.md`.
+
+**Stand 02.12.2026:** Erledigt durch Gebrauch (Triage 02.12.2026, Entscheid `100-Cowork/q-lab/entscheide/2026-12-02-abnahme-durch-gebrauch-standard.md`). Spiel, Projekt `fertig`; was beim Spielen stört, wird eine neue Zeile im Eingang.
 
 ## Ziel
 

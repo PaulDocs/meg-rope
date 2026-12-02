@@ -31,7 +31,11 @@ Ein Browserspiel fürs iPad, in dem man mit einem Strichmännchen von Gebäude z
   `docs/arbeit/eingang.md`. Adressen werden nie wiederverwendet.
 - **Gebaut wird erst nach «BAU FREI»** von Pascal. Erfassen und Triagieren ist
   ohne Go erlaubt. Höfliche Fragen sind kein Go.
-- Nur Pascal nimmt ab (abnahme → erledigt).
+- Abnahme durch Gebrauch ist der Standard (Entscheid `100-Cowork/q-lab/entscheide/2026-12-02-abnahme-durch-gebrauch-standard.md`, Ablauf `20-Infra/ablauf-pruefen-reparieren.md`):
+  Neue Karten bekommen `abnahme: 0`; grün und gemergt heisst `erledigt` mit Vermerk «durch Gebrauch», was beim
+  Benutzen stört, wird eine neue Zeile im Eingang. Art 1 (maschinell) nimmt Claude mit Beleg ab. Art 3 nimmt nur
+  Pascal ab, und nur mit einem Satz, warum die Karte in eine dieser Gruppen gehört: Rückspielprobe eines Backups,
+  Ja zum Live-Release, Geld und Löschen echter Daten, RAV-Nachweis. `abnahme` steht nur auf Gebautem.
 - Immer nur ein kleiner Schritt aufs Mal, Erfolgs-Kriterien vorab. Nach jedem
   Schritt: sag Pascal genau, wie er testet. Abnahmen klein halten, höchstens
   7 Punkte.
@@ -69,7 +73,7 @@ Ein Browserspiel fürs iPad, in dem man mit einem Strichmännchen von Gebäude z
   `~/.claude/hooks/pruefstand.py` lässt Commit und Push sonst nicht durch.
 - `/q-pr-gegenlesen` ist gelaufen und kein `issue (blocking)` ist offen.
 - `docs/STAND.md` und eine Chronik-Datei des Tages sind nachgeführt.
-- Die Karte steht auf `abnahme`, mit Testanleitung für Pascal.
+- Die Karte trägt ihre Abnahme-Art (Standard Art 0: nach dem Merge `erledigt` mit Vermerk «durch Gebrauch»; Art 3 nur mit Begründung und Testanleitung für Pascal).
 - Ungetestetes heisst «ungetestet».
 
 Reihenfolge: `/q-pr-pruefen` → `/q-pr-gegenlesen` → Commit → `/q-sitzung-meldung`;

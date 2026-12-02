@@ -2,15 +2,20 @@
 objekt: karte
 bereich: meg-rope
 erstellt: 2026-11-12
-stand: 2026-11-12
-status: abnahme
+stand: 2026-12-02
+status: erledigt
+abnahme: 0
 ---
 # B11 – «Freier Schwung» beschleunigt wie Normal
+
+**Abnahme:** Art 0 – durch Gebrauch (Triage 02.12.2026).
 
 Auftrag von Pascal am 12.11.2026:
 
 > Die zweite Spielvariante soll das selbe Beschleunigungskonzept haben wie das
 > Normal
+
+**Stand 02.12.2026:** Erledigt durch Gebrauch (Triage 02.12.2026, Entscheid `100-Cowork/q-lab/entscheide/2026-12-02-abnahme-durch-gebrauch-standard.md`). Spiel, Projekt `fertig`; was beim Spielen stört, wird eine neue Zeile im Eingang.
 
 ## So verstanden und gebaut
 

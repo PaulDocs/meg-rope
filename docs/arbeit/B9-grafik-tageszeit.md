@@ -2,15 +2,20 @@
 objekt: karte
 bereich: meg-rope
 erstellt: 2026-11-12
-stand: 2026-11-12
-status: abnahme
+stand: 2026-12-02
+status: erledigt
+abnahme: 0
 ---
 # B9 – Grafik: Tageszeit und Männchen mit Schal
+
+**Abnahme:** Art 0 – durch Gebrauch (Triage 02.12.2026).
 
 BAU FREI von Pascal am 12.11.2026:
 
 > Jetzt erstelle die Grafik dazu. Ich überlasse dir die Freiheit es zu
 > gestalten. Das Männchen bist du ;-)
+
+**Stand 02.12.2026:** Erledigt durch Gebrauch (Triage 02.12.2026, Entscheid `100-Cowork/q-lab/entscheide/2026-12-02-abnahme-durch-gebrauch-standard.md`). Spiel, Projekt `fertig`; was beim Spielen stört, wird eine neue Zeile im Eingang.
 
 ## Was gebaut ist
 
