@@ -54,9 +54,13 @@ Ein Browserspiel fürs iPad, in dem man mit einem Strichmännchen von Gebäude z
   | B | `B(\d+)` | `docs/arbeit/eingang.md`, `docs/arbeit/B*.md` |
 - **Im eigenen PR nachführen:** `CHANGELOG.md` (eigener Eintrag), `docs/chronik/JJMMTT-slug.md`,
   `docs/arbeit/eingang.md`. Kopf von `docs/STAND.md` nur die Tages-Abschluss-Sitzung.
-- **Merge-Weg:** _noch offen_ (Standard seit 06.11.2026: Claude mergt selbst, sobald `/q-pr-pruefen` grün,
-  `/q-pr-gegenlesen` ohne `issue (blocking)` und die CI komplett grün ist; reine Doku-PRs ohne CI nach dem
-  Nachführen; bleibt ein Blocker: melden, nicht mergen; kein Force-Push)
+- **Merge-Weg:** **Wochenrahmen (Entscheid Pascal 10.12.2026, in allen Projekten gleich):** Claude mergt selbst nur,
+  wenn Pascal **in dieser Sitzung** «BAU FREI Meg Rope» gesagt hat (gilt sieben Tage; die Sitzung mergt auch die PRs
+  ihrer Nebensitzungen, eine weitergereichte Freigabe zählt nicht) **und** `pruefen.sh` und CI grün sind und
+  `/q-pr-gegenlesen` ohne `issue (blocking)` ist (reine Doku: ohne CI und Gegenlesen). Trotz Rahmen nur nach Pascals
+  «Ja, mergen»: Migration auf echten Daten, Löschen, Geld, neue Abhängigkeit, roter Test ohne klare Ursache, PR mit
+  mehr als seinem Auftrag, Oberfläche ungesehen, Merge geht live. Ohne Rahmen immer nach «Ja, mergen». Release und
+  Live gibt der Rahmen nicht frei. Kein Force-Push.
 - **GitHub-API:** keine; Push per Deploy key (SSH `github-meg-rope`, nur dieses Repo)
 - **Dev nachziehen:** _noch offen_ (kein Dev-Checkout)
 - **Live:** Cloudflare Pages `meg-rope`, gebaut aus dem Live-Zweig `live` (vorbereitet, noch nicht eingerichtet:
